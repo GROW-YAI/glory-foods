@@ -8,11 +8,13 @@ import './index.css';
 import './App.css';
 import Contact from "./components/Contact";
 import Impact from "./components/Impact";
+import BoafoWidgetInitializer from "./components/BoafoWidgetInitializer";
 
 
 function App() {
   return (
     <div>
+      <BoafoWidgetInitializer />
       <Navbar />
       <Hero />
       <About />
